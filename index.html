@@ -30,7 +30,7 @@ body.open{padding:0}
 <div class="err" id="err" role="alert"></div></form>
 <iframe id="view" title="Книга рода"></iframe>
 <script>
-const SALT="3BIg5xmPvTde6i/eA54uYQ==",IV="gG13bj2DukFw3j1L",ITER=600000,SIZE=20061243,K='rod-family-key';let CTP=null,GOT=0,FAIL=false;
+const SALT="3BIg5xmPvTde6i/eA54uYQ==",IV="57UGxadR3w5YSJtD",ITER=600000,SIZE=27099435,K='rod-family-key';let CTP=null,GOT=0,FAIL=false;
 const $=i=>document.getElementById(i);
 const mb=x=>(x/1e6).toFixed(1).replace('.',',');
 function prog(){const p=Math.min(99,Math.floor(GOT*100/SIZE));$('st').innerHTML='Загружаю книгу: '+p+'% ('+mb(GOT)+' из '+mb(SIZE)+' МБ)<div class="bar"><i style="width:'+p+'%"></i></div>'}
